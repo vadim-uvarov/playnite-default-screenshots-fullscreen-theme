@@ -24,3 +24,9 @@ Fullscreen uses it because it's selected in fullscreen Settings (saved in `%APPD
 - `import.ps1`: copies the installed theme back into `theme\`, for when it was edited in place.
 
 Run them with `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1`.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Most of the theme is Playnite's default fullscreen theme
+(MIT, Copyright (c) 2020 Josef Nemec); the screenshot strip is the addition here.
+The audio files keep their own licenses, listed at the end of LICENSE.
