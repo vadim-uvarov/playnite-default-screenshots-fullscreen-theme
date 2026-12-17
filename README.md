@@ -11,22 +11,27 @@ The screenshots come from the Screenshot Utilities add-on, which must be install
 
 ## Files
 
-- `theme/`: the complete theme, as installed.
-- Changed from Playnite's default theme: only `theme.yaml` (id, name, author) and
-  `Views/GameDetails.xaml` (the screenshot strip, preview and styles).
+The theme ships only the files it changes, as Playnite's theme guide recommends:
+
+- `theme/theme.yaml`: id, name, author.
+- `theme/Views/GameDetails.xaml`: the game details view with the screenshot strip, preview and styles.
+
+Everything else (other views, styles, images, sounds, background music) comes from Playnite's own
+default fullscreen theme at run time: Playnite uses a theme's file when it has one and the default
+theme's file otherwise. So the theme also picks up later changes to the default theme's other files.
 
 Installed location: `%APPDATA%\Playnite\Themes\Fullscreen\DefaultScreenshots`.
 Fullscreen uses it because it's selected in fullscreen Settings (saved in `%APPDATA%\Playnite\fullscreenConfig.json`).
 
 ## Scripts
 
-- `install.ps1`: copies `theme\` to the installed location. Close Playnite first.
-- `import.ps1`: copies the installed theme back into `theme\`, for when it was edited in place.
+- `install.ps1`: replaces the installed theme with `theme\`. Close Playnite first.
+- `import.ps1`: copies the theme's files back from the installed theme into `theme\`,
+  for when they were edited in place.
 
 Run them with `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1`.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Most of the theme is Playnite's default fullscreen theme
+MIT, see [LICENSE](LICENSE). `Views/GameDetails.xaml` is based on Playnite's default fullscreen theme
 (MIT, Copyright (c) 2020 Josef Nemec); the screenshot strip is the addition here.
-The audio files keep their own licenses, listed in [NOTICE](NOTICE).
