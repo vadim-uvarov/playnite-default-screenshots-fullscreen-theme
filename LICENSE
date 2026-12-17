@@ -20,16 +20,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-----------------------------------------------------------------------------------------
-Audio (not covered by the MIT license above)
-
-These files come unchanged from Playnite's default fullscreen theme, which lists their sources as:
-
-theme/audio/background.mp3
-  Background music obtained from
-  https://www.zapsplat.com/music/shades-of-orange-a-serene-relaxing-warm-ambient-piece-with-slow-mellow-chords-perfect-for-relaxation-meditation-etc/
-  (Attribution license)
-
-theme/audio/navigation.wav, theme/audio/activation.wav
-  Navigation sounds obtained from https://www.kenney.nl (CC0 license)

@@ -29,4 +29,4 @@ Run them with `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 
 MIT, see [LICENSE](LICENSE). Most of the theme is Playnite's default fullscreen theme
 (MIT, Copyright (c) 2020 Josef Nemec); the screenshot strip is the addition here.
-The audio files keep their own licenses, listed at the end of LICENSE.
+The audio files keep their own licenses, listed in [NOTICE](NOTICE).
