@@ -9,6 +9,7 @@ The screenshots come from the Screenshot Utilities add-on, which must be install
 - Pressing A on a thumbnail opens it full screen. That viewer is part of the
   [Fullscreen Edit Metadata](https://github.com/vadim-uvarov/playnite-fullscreen-edit-metadata-plugin)
   extension (1.2 or later), not of this theme.
+- Favorite games show a small star in the top right corner of their card.
 
 ## Install
 
@@ -27,6 +28,7 @@ The theme ships only the files it changes, as Playnite's theme guide recommends:
 
 - `theme/theme.yaml`: id, name, author.
 - `theme/Views/GameDetails.xaml`: the game details view with the screenshot strip, preview and styles.
+- `theme/DerivedStyles/ListGameItemTemplate.xaml`: the game card in the main list, with a star on favorites.
 
 Everything else (other views, styles, images, sounds, background music) comes from Playnite's own
 default fullscreen theme at run time: Playnite uses a theme's file when it has one and the default
